@@ -242,11 +242,23 @@
         </a>
       </td>
     </tr>
+    <tr>
+      <td align="center" colspan="3">
+        <img src="https://img.shields.io/badge/NSDA-IT%20Support%20%26%20Services%20Level--3-FF6B00?style=for-the-badge" width="350"/><br>
+        <small><b>IT Support and Services Level-3</b></small><br><br>
+        <a href="https://github.com/RHSrabon14/RHSrabon14/blob/main/assets/nsda_it_support.pdf" target="_blank">
+          <img src="https://img.shields.io/badge/📄_View_PDF-4285F4?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+        </a>
+        <a href="https://raw.githubusercontent.com/RHSrabon14/RHSrabon14/main/assets/nsda_it_support.pdf" download>
+          <img src="https://img.shields.io/badge/⬇️_Download-FF0000?style=for-the-badge&logo=download&logoColor=white"/>
+        </a>
+      </td>
+    </tr>
   </table>
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🏆_Total_Certificates-9-00D1FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🏆_Total_Certificates-10-00D1FF?style=for-the-badge" />
 </p>
 
 <img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
@@ -466,7 +478,7 @@
   <br><br>
   <img src="https://img.shields.io/badge/📅_Last_Updated-August_2026-blue?style=flat-square" />
   <img src="https://img.shields.io/badge/📊_Total_Repositories-3-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/🏆_Certificates-9-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/🏆_Certificates-10-success?style=flat-square" />
   <img src="https://img.shields.io/badge/🚀_Featured_Projects-2-00D1FF?style=flat-square" />
 </div>
 
